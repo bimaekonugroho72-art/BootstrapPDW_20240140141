@@ -1,0 +1,30 @@
+/* Atur tinggi carousel agar konsisten */
+.carousel-item img {
+    height: 600px;
+    object-fit: cover; /* Penting agar gambar penuh tanpa distorsi */
+}
+
+/* Styling untuk 10 foto galeri */
+.gallery-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.bg-dark-50 {
+    background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+.custom-jumbotron {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('header-bg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Custom grid untuk 5 foto per baris pada layar besar */
+@media (min-width: 992px) {
+    .col-lg-2-4 {
+        flex: 0 0 auto;
+        width: 20%;
+    }
+}
